@@ -17,7 +17,7 @@ workflows:
     '.github/workflows/reviewdog.yml':
         - 'actions/checkout@v7.0.1'
         - 'haya14busa/action-cond@v1.2.1'
-        - 'reviewdog/action-hadolint@v1.56.0'
+        - 'reviewdog/action-hadolint@v1.57.0'
         - 'reviewdog/action-misspell@v1.31.1'
         - 'reviewdog/action-shellcheck@v1.36.0'
     '.github/workflows/test.yml':
@@ -53,9 +53,9 @@ dependencies:
         commit: 'sha1-913d79bee393e8781552525257650430a28663e6'
         owner_id: 48765237
         repo_id: 234837904
-    'reviewdog/action-hadolint@v1.56.0':
-        ref: 'v1.56.0'
-        commit: 'sha1-a3bc84c51f4ddbcbc5b91d950d0b66c15c88b113'
+    'reviewdog/action-hadolint@v1.57.0':
+        ref: 'v1.57.0'
+        commit: 'sha1-a1cdd83bb88786e06c66709a6c7e0862c4ba575e'
         owner_id: 48765237
         repo_id: 226392298
     'reviewdog/action-misspell@v1.31.1':
